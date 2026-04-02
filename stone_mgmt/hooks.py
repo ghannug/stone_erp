@@ -5,6 +5,12 @@ app_description = "Marble & Granite Processing Business"
 app_email = "ghannu@gmail.com"
 app_license = "mit"
 
+
+doc_events = {
+    "Customer": {
+        "validate": "stone_mgmt.stone_management.utils.customer.validate_customer_abbreviation"
+    }
+}
 # Apps
 # ------------------
 

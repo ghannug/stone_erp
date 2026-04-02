@@ -1,0 +1,100 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-04-02 11:57:06.355921",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "block_id",
+  "block_sequence",
+  "column_break_lqgc",
+  "length",
+  "width",
+  "height",
+  "section_break_hdki",
+  "calculated_quantity",
+  "adjusted_quantity",
+  "remark"
+ ],
+ "fields": [
+  {
+   "bold": 1,
+   "fieldname": "block_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Block Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "block_sequence",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Block Sequence",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lqgc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "length",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Length (Inch)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "width",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Width (Inch)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Height (Inch)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_hdki",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "calculated_quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Calculated Quantity (Tonne)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "adjusted_quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Adjusted Quantity (Tonne)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-02 13:47:58.239764",
+ "modified_by": "Administrator",
+ "module": "Stone Management",
+ "name": "Stone Receipt Block",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
